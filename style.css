@@ -1,0 +1,47 @@
+body{
+    margin: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #b9d8d8;
+}
+div{
+    padding: 20px;
+    margin: 10px;
+    background-color:azure;
+    border: 1px #5f992f;
+    border-radius: 30px ;
+}
+
+div:first-child{
+    background-color:azure;
+    text-align: center;
+}
+
+div:nth-child(2){
+background-color:azure;
+text-align: center;
+}
+
+a{
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin:  15px;
+}
+
+a:hover{
+    color: rgb(163, 97, 119);
+}
+
+div:nth-child(3){
+    background-color: azure;
+    text-align: center;
+}
+
+div:last-child{
+    background-color:black;
+    color:black;
+    text-align: center;
+}
+
+img{
+    border-radius: 30px;
+}
